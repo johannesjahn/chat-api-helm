@@ -6,7 +6,7 @@ images:
     version: 2.1.346
   frontend:
     name: johannesjahn/nacho-chat
-    version: 1.6.195
+    version: 1.6.196
 secrets:
   DB_USER: 'chat'
   DB_PASS: 'chat2'
